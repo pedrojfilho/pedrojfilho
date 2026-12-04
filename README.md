@@ -1,172 +1,108 @@
-<h1 align="center">🚀 Olá! Eu sou <span style="color:#4c8bf5">Pedro Filho</span></h1>
+<h1 align="center">👋 Olá! Eu sou <span style="color:#4c8bf5">Pedro Filho</span></h1>
 
-<p align="center" style="font-size: 1.2em;">
-  <strong>Data Engineer | Data Analyst | AWS | Azure | Databricks | Python | SQL | Spark</strong><br>
-  Apaixonado por dados, arquitetura de pipelines e soluções em larga escala.
+<p align="center">
+  <strong>Data Engineer @ Xpand IT · Lisboa 🇵🇹</strong><br>
+  Databricks · dbt · Airflow · Azure DevOps · CI/CD · DataOps · Lakehouse<br>
+  <em>5x Databricks Certified (DE Professional) · 3x Microsoft Certified</em>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pedro-jsfilho"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:pedrojsilva25@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
 
-## 📌 Sobre Mim
+## 📌 Sobre mim
 
-Sou um profissional apaixonado por **Engenharia de Dados**, construindo pipelines, arquiteturas em cloud e análises que geram impacto real. Minha ultima experiencia foi na IBM Brasil atuando em um time de engenharia de dados com data warehouse. 
+Sou **Data Engineer na Xpand IT**, em Lisboa, construindo e operando plataformas de dados em **Databricks** para clientes enterprise: ingestão, transformação com **dbt**, orquestração com **Airflow** e muita automação de **CI/CD e DataOps** com **Azure DevOps**.
 
-💡 Atuo com:
-- ETL/ELT pipelines (RAW → Bronze → Silver → Gold)
-- AWS (S3, Glue, Athena, IAM, Step Functions)
-- Azure (Data Factory, Databricks, Data Lake)
-- Spark e PySpark para processamento distribuído
-- SQL avançado para modelagem e análise
-- Power BI e storytelling analítico
-- Data Quality e governança de dados
+Antes da engenharia de dados, passei quase 6 anos como **fisioterapeuta e analista de performance hospitalar**, modelando dados de UTI e construindo KPIs e dashboards. Foi esse trabalho com dados clínicos que me trouxe para a área. Depois veio a **IBM** (data quality e ETL) e, em 2026, a mudança para Portugal.
 
-🏃 Corredor de longas distâncias, disciplina e consistência fazem parte de tudo o que faço.
+🏃 Corredor de longas distâncias: disciplina e consistência fazem parte de tudo o que faço.
 
 ---
 
-# 🛠️ Tecnologias & Ferramentas
+## 💼 O que tenho feito na Xpand IT
 
-## ☁️ **Cloud – AWS & Azure**
-<p>
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS%20Glue-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Athena-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+**🔄 Ingestão & transformação**
+- Pipelines Bronze/Silver para uma migração enterprise para Databricks, com média de **375 ingestões de tabelas por semana** (pico de 80/dia)
+- Processamento paralelo multi-thread no framework de ingestão (S3, ADLS, SFTP): pipeline mais pesado de **12h → 2h (-83%)**
+- Refatoração dos wrappers dbt (utilitários, Silver, Gold) com checkpoints e catch-up, sem reprocessamento de histórico completo
 
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure%20Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure%20Data%20Lake-039BE5?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-</p>
+**🚀 CI/CD & automação**
+- Pipelines YAML genéricos e reutilizáveis no Azure DevOps, compartilhados por **25 projetos** (DEV → QA → PROD)
+- CI/CD com **Databricks Asset Bundles** + Azure DevOps integrado ao dbt: promoção de ambientes, versionamento e rollback
+- Deploy automatizado de jobs Databricks e de DAGs do Airflow para produção
+
+**🛎️ DataOps & automação de incidentes**
+- Automação end-to-end (Log Analytics + Databricks + Airflow + Azure DevOps) que substituiu a revisão manual diária de falhas: detecção, classificação de erros conhecidos com base em 12 meses de histórico, abertura e fechamento automático de work items e relatórios diários por Data Product
 
 ---
 
-## 🔥 **Engenharia de Dados**
+## 🏅 Certificações
+
+| Databricks | Microsoft | Outras |
+|---|---|---|
+| Data Engineer **Professional** | Fabric Data Engineer Associate | Anthropic: Claude 101 |
+| Data Engineer Associate | SQL AI Developer Associate | Databricks GenAI Fundamentals |
+| Machine Learning Engineer Associate | Azure Fundamentals | |
+| Generative AI Engineer Associate | | |
+| Context Engineer Associate | | |
+
+---
+
+## 🛠️ Stack
+
+**☁️ Plataforma & Lakehouse**
 <p>
-  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PySpark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black"/>
   <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Delta%20Lake-00ADD4?style=for-the-badge&logo=delta&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Unity%20Catalog-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft%20Fabric-117865?style=for-the-badge&logo=microsoft&logoColor=white"/>
 </p>
 
----
+**🔧 Transformação & Orquestração**
+<p>
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
+</p>
 
-## 🐍 **Programação & Query Engines**
+**🚀 DevOps & Cloud**
+<p>
+  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+</p>
+
+**🐍 Linguagens**
 <p>
   <img src="https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PowerShell-012456?style=for-the-badge&logo=powershell&logoColor=white"/>
 </p>
 
 ---
 
-## 📊 **Análise de Dados**
-<p>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Pandas-130654?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-</p>
+## 📂 Projetos
+
+### 🔥 [AWS Olist ETL – Lakehouse Architecture](https://github.com/pedrojfilho/Olist_Project_ETL)
+Pipeline end-to-end em arquitetura **RAW → Bronze → Silver → Gold** na AWS: Glue (PySpark + Crawlers), S3 como Data Lake, Athena, Step Functions para orquestração, IAM granular e modelagem dimensional (Star Schema) com fact tables de KPIs.
+
+### 🧠 IBM – Data Quality & ETL
+Validadores para tabelas de dimensão e fato (control totals, duplicados, nulos, schema) e uma aplicação de monitoramento diário com alertas via Slack para 15 datasets críticos.
 
 ---
 
-# 📂 Projetos
-
----
-
-# ✅ **PROJETOS CONCLUÍDOS**
-
-## 🧠 **IBM – Data Quality Validators & ETL Pipelines**
-**Status:** ✔️ Concluído  
-**Descrição:**  
-Desenvolvimento e manutenção de pipelines corporativos com forte foco em qualidade de dados:
-
-- Duplicate Check  
-- Referential Integrity  
-- Schema Validation  
-- Missing Values  
-- Filter Type 2  
-- Automação em pipelines EID, Datamart Parquet, Self-Serve e EPMM  
-
-🔧 *Techs:* PySpark, SQL, YAML, IBM COS, Data Quality Validators
-
----
-
-## 🔥 **AWS Olist ETL Project – Lakehouse Architecture**
-**Status:** ✔️ Concluído  
-
-Projeto completo de **Engenharia de Dados**, envolvendo a construção de um pipeline end-to-end
-baseado em arquitetura **Lakehouse** e boas práticas de **Data Warehouse / Analytics Engineering**.
-
-### 🔧 Tecnologias & Conceitos
-- Arquitetura **RAW → Bronze → Silver → Gold**
-- **AWS Glue** (Jobs em PySpark e Crawlers)
-- **Amazon S3** como Data Lake
-- **Amazon Athena** para queries analíticas
-- **AWS Step Functions** para orquestração
-- **IAM** com permissões granulares
-- **Modelagem dimensional (Star Schema)**
-- Fact tables base e agregadas (KPIs)
-- Validação de dados e tratamento de edge cases
-
-📌 *Projeto finalizado e consolidado como um dos principais cases do meu portfólio em Engenharia de Dados.*
-
----
-
-# 🚧 **Projetos em Andamento**
-
-### 📊 **Data Analytics – Vendas & Performance**
-**Status:** 🔄 Em desenvolvimento  
-
-Novo projeto focado em **análise de dados e visualização**, com ênfase em transformar dados
-analíticos em **insights de negócio e dashboards executivos**.
-
-### 🛠️ Tecnologias previstas
-- Python (Pandas, análise exploratória)
-- SQL
-- Power BI
-- Modelagem semântica e métricas de negócio
-- Storytelling com dados
-
-📌 *Projeto voltado à camada de consumo e tomada de decisão, complementando minha atuação
-em Engenharia de Dados.*
-
----
-
-
-# 🧭 **PROJETOS FUTUROS**
-### ⚙️ Pipeline ETL com Databricks & PySpark  
-Delta Lake, Z-Order, Vacuum, Data Lakehouse
-
-### 📈 SQL Challenges – Consultas Avançadas  
-Window functions, CTEs, queries analíticas
-
----
-
-# 📊 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pedrojfilho&theme=tokyonight" height="180">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pedrojfilho&theme=tokyonight" height="180">
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pedrojfilho&theme=tokyonight" height="180">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pedrojfilho&theme=tokyonight" height="180">
-</p>
-
 ---
 
-# 📈 Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pedrojfilho&theme=tokyo-night&hide_border=true" />
-</p>
-
-
-# 📬 Como me encontrar?
-
-📩 **Email:** pedrojsilva25@gmail.com  
-💼 **LinkedIn:** https://www.linkedin.com/in/pedro-jsfilho
-
----
-
-✨ *Sempre evoluindo — um pipeline por vez!*
+✨ *Sempre evoluindo, um pipeline por vez!*
